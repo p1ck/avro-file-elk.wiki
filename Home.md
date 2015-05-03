@@ -45,3 +45,6 @@ There was a Logstash [issue](https://github.com/elastic/logstash/issues/1566) di
 * external file reader could peek at schemas and dynamically configure Logstash
   * still requires Kafka
   * unnecessarily complex
+
+## Other things
+* Logstash is changing the way [contrib plugins](https://www.elastic.co/blog/plugin-ecosystem-changes) work in 1.5, so plugins are in transition.  I was only able to get the Avro codec to work in the 1.5 release candidate 3, and not in the latest 1.4 stable release.  This may be a problem for existing workflows.
